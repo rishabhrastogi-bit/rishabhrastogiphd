@@ -18,7 +18,7 @@
 
   /* ---------- the career, oldest layer first ---------- */
   var LAYERS = [
-    { id: 'degrees', a: START, b: ym(2015, 1), k: 'teal', title: 'Nanotechnology degrees', sub: 'Amity University, India', years: '2010–15',
+    { id: 'degrees', a: START, b: ym(2015, 1), k: 'teal', title: 'Nanotechnology degrees', sub: 'Amity University, India', note: 'Lighter rows: summer research at BARC and Delhi University', years: '2010–15',
       when: 'Aug 2010 to Aug 2015', where: 'Amity University, Noida, India',
       facts: ['B.Tech and M.Tech in nanotechnology', 'Lighter rows: summer research at BARC and Delhi University'], link: ['/#internships', 'See the internships'] },
     { id: 'unisa', a: ym(2015, 1), b: ym(2015, 8), k: 'teal2', title: 'Visiting researcher', sub: 'University of South Australia', years: '2015',
@@ -182,7 +182,7 @@
     root.insertAdjacentHTML('beforeend',
       '<div class="cs-grid"><div class="cs-stage"><canvas role="img" aria-label="A stack of ' + N + ' atoms, one for each week since August 2010, coloured by type of work."></canvas>' +
       '<ul class="cs-labels">' + list.map(function (l) {
-        return '<li data-id="' + l.id + '"><button type="button" aria-pressed="false"><span class="cs-row"><b><span class="cs-long">' + l.title + '</span><span class="cs-short">' + (l.short || l.title) + '</span></b><span class="cs-years">' + l.years + '</span></span><span class="cs-sub">' + l.sub + '</span></button></li>';
+        return '<li data-id="' + l.id + '"><button type="button" aria-pressed="false"><span class="cs-row"><b><span class="cs-long">' + l.title + '</span><span class="cs-short">' + (l.short || l.title) + '</span></b><span class="cs-years">' + l.years + '</span></span><span class="cs-sub">' + l.sub + '</span>' + (l.note ? '<span class="cs-sub">' + l.note + '</span>' : '') + '</button></li>';
       }).join('') + '</ul><div class="cs-tip" hidden></div></div><div class="cs-detail" aria-live="polite"></div></div>' +
       '<div class="cs-foot"><ul class="cs-key">' + [['teal', 'Research'], ['gold', 'Industry'], ['pink', 'Building and advising'], ['gap', 'Between roles']].map(function (k) { return '<li><i class="atom ' + k[0] + '"></i>' + k[1] + '</li>'; }).join('') +
       '</ul><button type="button" class="cs-btn">Scatter them</button></div>');
