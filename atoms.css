@@ -79,3 +79,32 @@
 @media(prefers-reduced-motion:reduce){
   .cs-labels li{transition:none;}
 }
+
+/* ---------- world map (worldmap.js) ---------- */
+.wm-stage{position:relative;overflow:hidden;}
+.wm-stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;}
+.wm-layer{position:absolute;left:0;top:0;width:1296px;height:540px;transform-origin:0 0;}
+.wm-narrow .wm-layer{display:none;}
+.wm-card{position:absolute;white-space:nowrap;background:rgba(11,15,32,.86);padding:9px 12px 10px;border-radius:12px;border:1px solid rgba(255,255,255,.09);box-shadow:0 10px 30px rgba(0,0,0,.35);line-height:1.3;color:#fff;}
+.wm-country{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:7px;}
+.wm-n{display:inline-flex;gap:4px;margin-right:8px;vertical-align:1px;}
+.wm-n i{font-style:normal;font-family:'DM Sans',sans-serif;letter-spacing:0;width:19px;height:19px;border-radius:50%;display:inline-grid;place-items:center;font-size:11px;font-weight:600;color:#0b0f20;background:linear-gradient(135deg,#8fe6dc,#f3c566);}
+.wm-row{display:flex;align-items:center;gap:10px;}
+.wm-row+.wm-row{margin-top:7px;}
+.wm-tiles{display:flex;gap:5px;flex:none;}
+.wm-multi .wm-tiles{width:76px;}
+.wm-tile{height:30px;min-width:30px;padding:3px 6px;border-radius:7px;background:#fff;display:grid;place-items:center;}
+.wm-tile img{max-height:24px;max-width:62px;display:block;}
+.wm-tile.sq img{max-width:24px;}
+.wm-atom{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);}
+.wm-atom b{width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff9cc0,#e8196a 45%,#7a0d38);}
+.wm-row b{display:block;font-size:14px;font-weight:600;color:#fff;line-height:1.2;}
+.wm-row em{display:block;font-style:normal;font-size:12px;color:#aeb6cc;margin-top:1px;}
+.wm-title{position:absolute;left:28px;bottom:58px;}
+.wm-title div{font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.16em;color:#00e5cc;text-transform:uppercase;}
+.wm-title b{display:block;font-size:22px;font-weight:600;margin-top:4px;color:#fff;}
+.wm-key{position:absolute;left:28px;bottom:22px;font-size:13px;}
+.wm-list{display:none;}
+.wm-narrow .wm-list{display:grid;gap:10px;padding:4px 12px 12px;align-items:start;}
+.wm-narrow .wm-card{position:static;white-space:normal;box-shadow:none;background:rgba(255,255,255,.04);}
+@media (min-width:600px){.wm-narrow .wm-list{grid-template-columns:1fr 1fr;}}
