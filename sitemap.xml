@@ -2,8 +2,32 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://rishabhrastogiphd.netlify.app/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://rishabhrastogiphd.netlify.app/blog/career-in-atoms/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://rishabhrastogiphd.netlify.app/blog/made-in-usa-chips/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://rishabhrastogiphd.netlify.app/blog/rf-chips-india/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://rishabhrastogiphd.netlify.app/blog/digital-dollar/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://rishabhrastogiphd.netlify.app/blog/you-cant-skip-the-ladder/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://rishabhrastogiphd.netlify.app/blog/reading-a-fab/</loc>
+    <lastmod>2026-12-17</lastmod>
   </url>
 </urlset>

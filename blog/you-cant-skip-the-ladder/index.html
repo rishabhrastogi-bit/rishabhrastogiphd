@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>You can’t skip the ladder: from planar to FinFET, nanosheet, forksheet and CFET | Rishabh Rastogi, Ph.D.</title>
+<meta name="description" content="Every chip node is a lesson you have to earn. Climb from 28nm planar to FinFET, nanosheet, forksheet, CFET and 2D channels, and watch each transistor build itself atom by atom.">
+<meta name="author" content="Rishabh Rastogi">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#0c1022">
+<link rel="canonical" href="https://rishabhrastogiphd.netlify.app/blog/you-cant-skip-the-ladder/">
+
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://rishabhrastogiphd.netlify.app/blog/you-cant-skip-the-ladder/">
+<meta property="og:site_name" content="Rishabh Rastogi, Ph.D.">
+<meta property="og:title" content="You can’t skip the ladder">
+<meta property="og:description" content="Every chip node is a lesson you have to earn. Climb from 28nm planar to FinFET, nanosheet, forksheet, CFET and 2D channels, and watch each transistor build itself atom by atom.">
+<meta property="og:image" content="https://rishabhrastogiphd.netlify.app/blog/you-cant-skip-the-ladder/cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A transistor seen end-on, drawn in atoms.">
+<meta property="article:published_time" content="2026-04-21">
+<meta property="article:modified_time" content="2026-12-17">
+<meta property="article:author" content="https://rishabhrastogiphd.netlify.app/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="You can’t skip the ladder">
+<meta name="twitter:description" content="Every chip node is a lesson you have to earn. Climb from 28nm planar to FinFET, nanosheet, forksheet, CFET and 2D channels, and watch each transistor build itself atom by atom.">
+<meta name="twitter:image" content="https://rishabhrastogiphd.netlify.app/blog/you-cant-skip-the-ladder/cover.jpg">
+
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../blog.css">
+<link rel="stylesheet" href="../../atoms.css">
+<script src="../../atoms.js" defer></script>
+<script src="../figures.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "mainEntityOfPage": "https://rishabhrastogiphd.netlify.app/blog/you-cant-skip-the-ladder/",
+  "headline": "You can’t skip the ladder",
+  "description": "Every chip node is a lesson you have to earn. Climb from 28nm planar to FinFET, nanosheet, forksheet, CFET and 2D channels, and watch each transistor build itself atom by atom.",
+  "image": "https://rishabhrastogiphd.netlify.app/blog/you-cant-skip-the-ladder/cover.jpg",
+  "datePublished": "2026-04-21",
+  "dateModified": "2026-12-17",
+  "inLanguage": "en",
+  "author": {
+    "@type": "Person",
+    "name": "Rishabh Rastogi",
+    "url": "https://rishabhrastogiphd.netlify.app/",
+    "sameAs": "https://www.linkedin.com/in/rishabh-rastogi-phd"
+  },
+  "about": [
+    "Gate-all-around nanosheet",
+    "FinFET",
+    "Forksheet",
+    "CFET",
+    "FD-SOI",
+    "2D materials",
+    "Semiconductor roadmap"
+  ]
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-logo">Rishabh <span>Rastogi</span></a>
+  <ul class="nav-links">
+    <li class="wide"><a href="/#journey">Journey</a></li>
+    <li class="wide"><a href="/#publications">Publications</a></li>
+    <li><a href="/#blog" aria-current="true">Blog</a></li>
+    <li><a href="/#contact" class="nav-cta">Contact Me</a></li>
+  </ul>
+</nav>
+
+<article>
+  <header class="post-top">
+    <div class="post-top-in">
+      <a href="/#blog" class="post-back">← Blog</a>
+      <h1>You can’t skip the ladder</h1>
+      <p class="post-by"><span>Rishabh Rastogi, Ph.D.</span> <span><time datetime="2026-04-21">21 April 2026</time> · 2 min read · <a href="#original">Original post ↓</a></span></p>
+      <div class="post-lead">
+        <p>Every chip node is a lesson you have to earn. Climb it one rung at a time and watch each transistor get built.</p>
+      </div>
+      <figure class="show ladder" data-figure="ladder">
+        <div class="ladder-foot">
+          <ul class="cs-key"><li><i class="atom teal"></i>Channel, where the current flows</li><li><i class="atom gold"></i>Gate, the switch</li><li><i class="atom white"></i>Insulator</li><li><i class="atom gap"></i>Silicon wafer</li></ul>
+        </div>
+      </figure>
+    </div>
+  </header>
+
+  <div class="post-body">
+    <p>Each picture shows a transistor end-on, with the current flowing towards you. They’re sketches, not to scale. Dates from here on are industry plans, not promises.</p>
+
+    <h2>Each rung pays for the next</h2>
+    <p>FinFETs taught fabs to carve tall, thin shapes. Nanosheets needed that, plus films grown evenly around every sheet. The CFET needs all of it twice, with one transistor on top of the other.</p>
+    <p>Skip a rung and you aren’t just missing a machine. You’re missing a skill.</p>
+    <p>I joined the climb at the nanosheet rung. At ASM, inside IMEC’s 300mm fab, I worked on the atomic layer deposition that wraps the gate around the channel, for nanosheets and for the CFET after them.</p>
+
+    <h2>The parallel track</h2>
+    <p>Not every chip needs the top rung. FD-SOI keeps the transistor flat and puts a layer of insulator under it to stop the leak. STMicroelectronics started at 28nm, GlobalFoundries offers 22nm, and ST’s first 18nm chips are now reaching customers.</p>
+    <p>It suits radar, cars and connected devices. For a country that wants its own chip supply, that’s a real option: a parallel track, not a dead end. <a href="/blog/rf-chips-india/">Here’s what that could mean for India</a>.</p>
+    <p class="big">Performance and AI sit at the top of the ladder. Sovereignty often starts lower down.</p>
+
+    <section class="orig" id="original">
+      <h2>The original post</h2>
+      <p>The graphic as I posted it on LinkedIn on 21 April 2026.</p>
+      <div class="slides one" data-slides><a href="slides/01.jpg" target="_blank" rel="noopener"><img src="slides/01.jpg" width="941" height="1672" loading="lazy" alt="Slide 1 of 1 of the original LinkedIn post"></a></div>
+      <p class="orig-note"><b>Updated since posting.</b> On imec’s roadmap the forksheet (around 2030) comes before the CFET (around 2033), so those two rungs are the other way round. The per-chip prices are rough illustrations.</p>
+    </section>
+
+    <section class="src">
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://www.imec-int.com/en/articles/outer-wall-forksheet-bridge-nanosheet-and-cfet-device-architectures-logic-technology" target="_blank" rel="noopener">imec on nanosheet, forksheet and CFET</a></li>
+        <li><a href="https://www.imec-int.com/en/articles/performance-boosters-scale-monolithic-cfet-across-multiple-logic-technology-nodes" target="_blank" rel="noopener">imec on bringing in the CFET at A7</a></li>
+        <li><a href="https://www.tomshardware.com/tech-industry/semiconductors/imecs-2026-roadmap-details-0-3nm-nodes-by-2038-cfet-transistors-become-viable-at-0-7nm-company-redefines-moores-law-as-cell-sizes-gain-importance-for-density" target="_blank" rel="noopener">imec’s 2026 roadmap and dates (Tom’s Hardware)</a></li>
+        <li><a href="https://www.nasdaq.com/press-release/stmicroelectronics-introduces-industrys-first-18nm-microcontroller-high-performance" target="_blank" rel="noopener">STMicroelectronics’ first 18nm FD-SOI chip</a></li>
+      </ul>
+      <p>First posted on LinkedIn on 21 April 2026. Facts checked and updated in December 2026.</p>
+    </section>
+
+    <a class="post-next" href="/blog/reading-a-fab/">Read next<b>Most investors can read a balance sheet. Very few can read a fab.</b></a>
+  </div>
+
+  <section class="post-end">
+    <div class="post-end-in">
+      <h2>The next rung is open</h2>
+      <p>I’ve worked on the steps between the lab and the fab, and I’m ready for the next one.</p>
+      <p>I’m open to my next full-time role in technical strategy, business development, applications engineering, or an operator seat at a deep tech startup.</p>
+      <div class="btns">
+        <a class="btn btn-pink" href="https://www.linkedin.com/in/rishabh-rastogi-phd" target="_blank" rel="noopener">Message me on LinkedIn</a>
+        <a class="btn btn-line" href="mailto:rishabhrastogi.phd@gmail.com">Send me an email</a>
+      </div>
+    </div>
+  </section>
+</article>
+
+<footer>
+  <p>© 2026 Rishabh Rastogi. All rights reserved. · <a href="/">rishabhrastogiphd.netlify.app</a></p>
+</footer>
+</body>
+</html>
